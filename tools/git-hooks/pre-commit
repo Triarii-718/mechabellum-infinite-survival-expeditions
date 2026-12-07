@@ -1,0 +1,16 @@
+#!/bin/sh
+# Local privacy safeguard; intentionally configured for this publication copy.
+email=$(git config --local --get user.email)
+case "$email" in
+  *@users.noreply.github.com) ;;
+  *) printf '%s\n' 'Commit stopped: set a repo-local GitHub noreply email for the dedicated account.' >&2; exit 1 ;;
+esac
+for role in GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT; do
+  ident=$(git var "$role" 2>/dev/null) || exit 1
+  actual=${ident#*<}
+  actual=${actual%%>*}
+  if [ "$actual" != "$email" ]; then
+    printf '%s\n' 'Commit stopped: effective identity differs from the repo-local public identity.' >&2
+    exit 1
+  fi
+done

@@ -1,0 +1,75 @@
+{
+  "scope": "All publication source files including local Git metadata, plus all decompressed player ZIP entries",
+  "matched_values_in_report": false,
+  "source_findings": [],
+  "release_findings": [
+    {
+      "file": "Mechabellum_Data/resources.assets",
+      "findings": {
+        "email_like": 6,
+        "email_like_utf16": 4
+      }
+    },
+    {
+      "file": "Mechabellum_Data/sharedassets0.assets",
+      "findings": {
+        "email_like": 50,
+        "personal_windows_path": 2
+      }
+    }
+  ],
+  "upstream_comparison": [
+    {
+      "file": "Mechabellum_Data/resources.assets",
+      "comparison": {
+        "email_like": {
+          "release_unique_values": 3,
+          "already_in_backup": 3,
+          "new_values": 0
+        },
+        "personal_windows_path": {
+          "release_unique_values": 0,
+          "already_in_backup": 0,
+          "new_values": 0
+        },
+        "email_like_utf16": {
+          "release_unique_values": 1,
+          "already_in_backup": 1,
+          "new_values": 0
+        }
+      }
+    },
+    {
+      "file": "Mechabellum_Data/sharedassets0.assets",
+      "comparison": {
+        "email_like": {
+          "release_unique_values": 49,
+          "already_in_backup": 49,
+          "new_values": 0
+        },
+        "personal_windows_path": {
+          "release_unique_values": 1,
+          "already_in_backup": 1,
+          "new_values": 0
+        },
+        "email_like_utf16": {
+          "release_unique_values": 0,
+          "already_in_backup": 0,
+          "new_values": 0
+        }
+      }
+    }
+  ],
+  "source_python_syntax_verified": 73,
+  "historical_source_hashes_verified": 49,
+  "release_zip_sha256": "d2cac007aa15839817ae1a113e50636dff57edf8b16423b46d883321d13a3b6e",
+  "local_git_has_commit": false,
+  "local_git_has_remote": false,
+  "personal_email_inheritance_overridden": true,
+  "privacy_hook_test_passed": true,
+  "limitations": [
+    "Pattern scanning cannot rule out all unknown or encoded secrets.",
+    "Upstream asset email-like strings and build paths remain; all matched values in these categories were also in original backups.",
+    "Public repository owner and chosen commit identity will be visible."
+  ]
+}

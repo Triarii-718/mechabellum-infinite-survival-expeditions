@@ -1,0 +1,39 @@
+{
+  "project_name": "Mechabellum Infinite Survival Expeditions",
+  "mod_version": "0.1.0-preview",
+  "mod_release_date": "2026-12-06",
+  "platform": "Windows x64",
+  "steam_app_id": 669330,
+  "steam_branch": "public",
+  "steam_build_id": "27110457",
+  "game_version": "2.1.0.3.2386",
+  "game_update": "2.1.0.3",
+  "game_update_release_date": "2026-12-03",
+  "game_update_source": "https://steamcommunity.com/app/669330/announcements/",
+  "version_evidence": "Installed Unity PlayerSettings.bundleVersion; installed Steam appmanifest buildid; official developer update announcement.",
+  "files": [
+    {
+      "path": "GameAssembly.dll",
+      "size": 93449216,
+      "sha256": "0820790d56a44b11db9e129805db3be1eff9624a46fa918ff7302ee0869e9be5"
+    },
+    {
+      "path": "Mechabellum_Data/level0",
+      "size": 3515088,
+      "sha256": "03b69699e483417274905ec26b5bb62d4700267b60a436f4d6fb6101391418c5"
+    },
+    {
+      "path": "Mechabellum_Data/resources.assets",
+      "size": 83710120,
+      "sha256": "fa8125aeb1384f83720ff4895ffbcd77d1e106df6968281ca8581eb7bea2fde6"
+    },
+    {
+      "path": "Mechabellum_Data/sharedassets0.assets",
+      "size": 826570696,
+      "sha256": "4d70e57cceab9b8e3ecbbd39ecbf1a76bd66eb9c78fdc2c009cb86f1e377e074"
+    }
+  ],
+  "release_asset": "Mechabellum-Infinite-Survival-Expeditions-v0.1.0-preview-game2.1.0.3.2386-build27110457.zip",
+  "repository_slug": "mechabellum-infinite-survival-expeditions",
+  "package_folder": "Mechabellum-Infinite-Survival-Expeditions"
+}

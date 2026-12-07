@@ -1,0 +1,42 @@
+# Generated player downloads; attach the ZIP to GitHub Releases.
+/dist/
+/releases/
+/build/
+/.venv/
+__pycache__/
+*.py[cod]
+# Never publish local game backups or extracted game data.
+/backups/
+/private/
+*.dll
+*.assets
+*.resS
+*.zip
+.env
+
+# Private credentials, local settings, reports and authentication material.
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.log
+*.dmp
+*.acf
+*.sqlite*
+*.db
+*.bak
+*.backup
+.npmrc
+.netrc
+.git-credentials
+credentials.json
+secrets.json
+settings.local.json
+/.ssh/
+/.aws/
+/.azure/
+/.codex/
+/.agents/

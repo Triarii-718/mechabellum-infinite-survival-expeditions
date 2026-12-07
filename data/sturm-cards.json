@@ -1,0 +1,142 @@
+[
+  {
+    "id": 20032,
+    "name": "Elite Specialist",
+    "typeID": 0
+  },
+  {
+    "id": 30104,
+    "name": "Improved Fortress",
+    "typeID": 1
+  },
+  {
+    "id": 30402,
+    "name": "Improved Melting Point",
+    "typeID": 4
+  },
+  {
+    "id": 30602,
+    "name": "Improved Wasp",
+    "typeID": 6
+  },
+  {
+    "id": 30803,
+    "name": "Improved Steel Ball",
+    "typeID": 8
+  },
+  {
+    "id": 31003,
+    "name": "Improved Crawler",
+    "typeID": 10
+  },
+  {
+    "id": 31104,
+    "name": "Improved Overlord",
+    "typeID": 11
+  },
+  {
+    "id": 31204,
+    "name": "Improved Stormcaller",
+    "typeID": 12
+  },
+  {
+    "id": 31304,
+    "name": "Improved Sledgehammer",
+    "typeID": 13
+  },
+  {
+    "id": 31603,
+    "name": "Improved Phoenix",
+    "typeID": 16
+  },
+  {
+    "id": 31702,
+    "name": "Improved War Factory",
+    "typeID": 17
+  },
+  {
+    "id": 31802,
+    "name": "Improved Wraith",
+    "typeID": 18
+  },
+  {
+    "id": 31903,
+    "name": "Improved Scorpion",
+    "typeID": 19
+  },
+  {
+    "id": 32103,
+    "name": "Improved Sabertooth",
+    "typeID": 21
+  },
+  {
+    "id": 32301,
+    "name": "Improved Sandworm",
+    "typeID": 23
+  },
+  {
+    "id": 32401,
+    "name": "Improved Tarantula",
+    "typeID": 24
+  },
+  {
+    "id": 33001,
+    "name": "Improved Void Eye",
+    "typeID": 30
+  },
+  {
+    "id": 30201,
+    "typeID": 2,
+    "name": "Extended Range Marksman"
+  },
+  {
+    "id": 30302,
+    "typeID": 3,
+    "name": "Assault Vulcan"
+  },
+  {
+    "id": 30502,
+    "typeID": 5,
+    "name": "Berserk Rhino"
+  },
+  {
+    "id": 30702,
+    "typeID": 7,
+    "name": "Fortified Mustang"
+  },
+  {
+    "id": 30902,
+    "typeID": 9,
+    "name": "Assault Fang"
+  },
+  {
+    "id": 31402,
+    "typeID": 14,
+    "name": "Fortified Hacker"
+  },
+  {
+    "id": 31503,
+    "typeID": 15,
+    "name": "Fortified Arclight"
+  },
+  {
+    "id": 32501,
+    "typeID": 25,
+    "name": "Extended Range Phantom Ray"
+  },
+  {
+    "id": 32602,
+    "typeID": 26,
+    "name": "Fortified Farseer"
+  },
+  {
+    "id": 32701,
+    "typeID": 27,
+    "name": "Assault Raiden"
+  },
+  {
+    "id": 32801,
+    "typeID": 28,
+    "name": "Strike Hound"
+  }
+]

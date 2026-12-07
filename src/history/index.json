@@ -1,0 +1,296 @@
+[
+  {
+    "file": "src/history/build_all_survival_upgrade_variants.py",
+    "sha256": "92659c99388888ae69fb034bf16cb97c26c2c31f322cc2d483f8df2f33fd9bfe",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_all_tech_mod.py",
+    "sha256": "bee4860774e7dbdda2b4d3255535c5da046021adac422c1df9bbd4276d16b46d",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_allow_upgraded_unit_drops.py",
+    "sha256": "7c8227929fc63cf282e1898c3ea42fe5243e54f8343e5468547861fc3610972f",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_automatic_offline_startup.py",
+    "sha256": "9453476e31a164342730e7a2bd519f2d90a132cfe3cc15e08eceda1b313cb2bb",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_crawler_mod.py",
+    "sha256": "a1d1cfb310e1cf7f86f4f71c749287a6ff1e8562f9eeb83bdaf9235b3c7cf5c9",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_equal_type_first_survival_unit_drop.py",
+    "sha256": "7af82a02c30ce506e35e4e9563812b33bcf4783508466265fac785d0cecf6853",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_exact_survival_popup_fix.py",
+    "sha256": "78178c1e564c2e937cae1ab7216f80ddf58728a29f39e06d98a32d0742a547d2",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_experimental_knell_size_fix.py",
+    "sha256": "73c30c57161a701385da4c2e34e01a263a28cc30333fcd029dac056aff8091b2",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_first_owned_survival_unit_drop.py",
+    "sha256": "6e72b47ff5a819724af5ee33064239c822fe1b4804779b573dddee641eea70f0",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_guaranteed_equipment_expansion.py",
+    "sha256": "c7827a02b222ac6e0fde0308477896d5fcc392c1e4b3da489182e4e8a70548fc",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_kill_xp_99_bundle.py",
+    "sha256": "b99fc7194d50829ac6196d923eb1762fccd716b7979b3df3f1cccc2f9e68d6a3",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_late_experimental_death_knell_drops.py",
+    "sha256": "3db7e19f4f03c2b61742fdd565fb8429f34cde35bdb831ac4bfbc8333daa3e82",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_level99_mod.py",
+    "sha256": "18a0f40f59ca6560cf16cd42485e89ae6e1172892fea5452b8c3c3f176e97c9c",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_level99_promote_fix.py",
+    "sha256": "5b846f3b5fec1551e71812cb413cd1a358aa86bc9dee8e37dbde74fb5abfeef2",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_level99_ui_sale_fix.py",
+    "sha256": "95c89e1db5c2a12c762145c6f0d0b116edb7b006a267de43216317d2fc64bfd5",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_native_reroll_bonuses.py",
+    "sha256": "b296ee5eb603f533799009563b42b4bbf845faf266de8bda870519b5c2f1ffa1",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_offline_unlocks.py",
+    "sha256": "d2d6afc7a90a7275b57516f744a20e6d59936ad827bdf1a149945f8c2bed8f1b",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_opening_reroll_base.py",
+    "sha256": "487f5862db16f449630ff4d9a0ca9a08a3bb39b8a897fa542076ef310d1fff0c",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_opening_reroll_ui.py",
+    "sha256": "5c7d64629cd2e4578a49fa295c0e9b501f2277691074a99b7b78c9ea5267c104",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_rank_art_mod.py",
+    "sha256": "6efa3ac0479595206f28c78a4a5da96f25ef79c6c015ab2d10ef241783a0a9fa",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_selection_grant_experimental_death_knell.py",
+    "sha256": "2f9d8870e0a8499e75dcdd904d2948e5f27dafbf7919ed08119740691af7df9c",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_shared_antiair_tech.py",
+    "sha256": "9ce8e2d31ecf2ff36997a5fffdd879b6ea822ea7b0db3abc99db2056fc3b5846",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_shared_survival_percentage_proposal.py",
+    "sha256": "2edc2b7b535a1071e80b880e9a0be2aaf9ed9f00eab16e1baaa21eec5be35967",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_solo_opening_fixes.py",
+    "sha256": "c127df132f16a6e33ad9b4329a46ac05942bcc01e89c49d3af87d7b536a427fb",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_solo_survival_rerolls.py",
+    "sha256": "fe74b8cd9e845ce86d2d6a93187f897c46248e079c7f121ae63634dfff589b3e",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_solo_survival_start_selection.py",
+    "sha256": "5469889282cec7e2a49c86651a37d587955f08b241f538ed4286264381a87215",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_specialist_exclusions.py",
+    "sha256": "0edb26adf9a9f85f92ef37ec7e0b6add292ee744a915cbaa2af7136a52783b59",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_sturm.py",
+    "sha256": "aee50bd4e783f4037dea9ae3b768c7f28bd1376705a7ce777038758398bb08fa",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_survival_100.py",
+    "sha256": "437e9cd1fc187a8259e30eee793067176155ffa0551fc62e0450b7b99a0df6ed",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_survival_comfort.py",
+    "sha256": "e441551c78986148fa246fb926bd095f49566c5ca7fb7bcddcfb43426f88465c",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_survival_unit_drops_98.py",
+    "sha256": "2c2b5667a68115ca1912782f18d0bbd71ade34fc088aa6c8ce3eaaceb64ac4f9",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_survival_wave_level_cap.py",
+    "sha256": "bc82f9d9d55f5cd4bb5257f985e07e6169bbb8f586e166b9503d2cf2593043a7",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_tech_ui_fix.py",
+    "sha256": "175b0db919a593ae7334a5466d40bb481427354a9a26c5735d3d97248da3ea44",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_unrestricted_unit_upgrade_cards.py",
+    "sha256": "e77aed97f4678580aa33ca0e346da6820cf22b460633ec453b58318e9545083c",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/build_wave_batch_mod.py",
+    "sha256": "bb3776bbfa773fd1d236756214213d00d0b1b87806be6eba388a8249b49337e1",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/extend_reroll_pool_exclusions.py",
+    "sha256": "576a91f4b87300dc5d7a172348ecefa090cce7a1852e43231e86aa2a024cb928",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/fix_late_unit_drop_localization.py",
+    "sha256": "83c9fc53211c946018f4280478eba7b7a2c7a1e7e327d80108de3f04e9034079",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/fix_sturm_team_lookup.py",
+    "sha256": "b1d2f67fd8120857fb2d561692e98853bfbdcb38150170d387b5209961d6ffda",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/import_reinforcement_csv.py",
+    "sha256": "7845b363588972df1a82e77325033a2b1ed2e85084b10488395c41219088bc18",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/level99_promotion_sites.py",
+    "sha256": "232e7efea5e3a6964234c5e68e2ca34eab6bd501999a75903330785d9262c1da",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/patch_emp_technology_shutdown.py",
+    "sha256": "1890ec6218d8ddd7370cd4243a123811e040712ced74399ffcd78b072a2e67ec",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/patch_explicit_friendly_fire.py",
+    "sha256": "2fcfbbaebfc6f59c62f40fff8de452687137d9eebfea670e016aae66d80932e7",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/patch_remaining_technology_shutdown.py",
+    "sha256": "5fac2e5f229a89a0a14ac61182efdd6716cb3e260603e4611571d5d5ba6cee9d",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/port_assets.py",
+    "sha256": "c80c99d396fd377e481727fee4fc5700e37d2ba66fbb01f24729abf19f0dcf16",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/port_context.py",
+    "sha256": "dc169fceda0f11c57b43a8c4230de48f6e3dfba0327508b33c5d4e16aeb1d230",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/port_native_mods.py",
+    "sha256": "05006490f58ac6c48fe0be60f7e181c44fa74e3b28dd207a1b3c183c35dd086d",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/rank_badge_art.py",
+    "sha256": "ad357361e06b9fba7bdb50539c44e96dac57817edb998640d7147b36233c7e7f",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/stage_mountain_antiair.py",
+    "sha256": "c54cf1f4c1ab3d2318564f7fb0539ba6e6e1426b52866f24cce770dfc1147a16",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  },
+  {
+    "file": "src/history/stage_rhino_sandworm_antiair.py",
+    "sha256": "bd398262f6fd75d9a9ce8c23e86ec5cccf0342bfd432e546645116271b1bd2bb",
+    "status": "historical; intermediate dependencies not bundled",
+    "syntax_valid": true
+  }
+]
